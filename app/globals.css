@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #15201c;
+  background: #f8fbf8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(79, 128, 104, 0.18), transparent 32rem),
+    linear-gradient(180deg, #f8fbf8 0%, #ffffff 46%, #f3f7f4 100%);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.focus-ring {
+  @apply focus:outline-none focus:ring-4 focus:ring-fern/20 focus:border-fern;
+}
